@@ -1,0 +1,18 @@
+# Sistema operativo / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Dipendenze e build (da rifinire col linguaggio del tool)
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+target/
+
+# Segreti — mai committare
+.env
+.env.*
+!.env.example
